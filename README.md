@@ -1,3 +1,3 @@
 # SamaOwl website
 
-Static GitHub Pages site for Momiji, Aoba, and Red Leaf. The Momiji site snapshot is under `momiji/`. See its README for credits and licensing.
+Public site for Momiji and Aoba. Each app has English and Japanese policy pages. See the Momiji README for credits and licensing.
