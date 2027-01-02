@@ -13,7 +13,7 @@ a{color:inherit;text-underline-offset:3px}
 [lang=ja]{font-family:var(--serif)}
 button{font:inherit;cursor:pointer;color:inherit;touch-action:manipulation}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#000;padding:10px 14px;z-index:99}
-section,footer{position:relative;padding-inline:max(var(--gut),calc((100% - 1200px)/2))}
+section,.credits{position:relative;padding-inline:max(var(--gut),calc((100% - 1200px)/2))}
 
 .button{display:inline-block;background:#c93c23;color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:99px;transition:transform .25s var(--out),background .2s}
 .button:hover{background:#b23018;transform:translateY(-2px)}.button:active{transform:scale(.97)}
@@ -24,7 +24,7 @@ section,footer{position:relative;padding-inline:max(var(--gut),calc((100% - 1200
 .bar{position:fixed;z-index:20;top:12px;left:50%;translate:-50% 0;width:min(1200px,calc(100% - 24px));display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px;border-radius:99px;color:#fff;border:1px solid #ffffff24;background:#1a2362eb;backdrop-filter:blur(14px)}
 .brand{display:flex;align-items:center;gap:8px;font-size:21px;font-weight:600;text-decoration:none;margin-right:auto}
 .brand img{transition:rotate .6s var(--out)}.brand:hover img{rotate:-22deg}
-nav{display:flex}nav a{padding:10px 14px;border-radius:99px;text-decoration:none;color:#dfe4ff;transition:background .2s}nav a:hover{background:#ffffff1f;color:#fff}
+
 
 /* opening */
 .hero{color:#fff;min-height:min(100svh,980px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center;padding-block:96px clamp(110px,13vw,190px);overflow:clip;background:radial-gradient(60vw 50vw at 76% 34%,#4357bd 0,#2a3a8c00 70%),linear-gradient(#141b4d,#2c3c92 88%)}
@@ -167,7 +167,7 @@ dd{margin:0;font:600 clamp(36px,4.8vw,66px)/1.1 var(--serif);font-variant-numeri
 .follow li svg{width:34px;margin-bottom:auto;fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
 .follow li a:hover svg{stroke:var(--red)}.follow li a:hover span{color:var(--soft)}
 .follow li b{font-size:21px;font-weight:600;margin-top:18px}.follow li span{color:#cdd4ff;overflow-wrap:anywhere;font-size:16px}
-footer{background:var(--night);padding-block:26px;font-size:14px;color:#c3caf0;display:grid;gap:8px}footer p{max-width:110ch}
+.credits{background:var(--night);padding-block:26px;font-size:14px;color:#c3caf0;display:grid;gap:8px}.credits p{max-width:110ch}
 
 /* things rise as they come into view, where the browser can tie that to the scroll; elsewhere they are simply there */
 @media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
@@ -183,8 +183,23 @@ footer{background:var(--night);padding-block:26px;font-size:14px;color:#c3caf0;d
 .reading{display:flex}.reading .seg{order:3}
 dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:620px) and (max-width:900px){.listen,.speak,.story{grid-column:span 4}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){nav{display:none}.bar{width:calc(100% - 20px)}}
+@media(max-width:700px){.bar{width:calc(100% - 20px)}}
 @media(max-width:380px){.picks{gap:3px}.picks button{width:44px;height:44px}.seg button{padding:0 13px}}
 .still *,.still *::before{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.pause{display:none}}
 @media(max-width:520px){.follow ul{grid-template-columns:minmax(0,1fr)}.follow li a{min-height:0;grid-template-columns:34px minmax(0,1fr);gap:0 16px;padding:16px 20px;align-items:center}.follow li svg{grid-row:span 2;margin:0}.follow li b{margin:0}}
+
+.study-page{--paper:#faf7f0;--ink:#192c3b;--serif:Georgia,"Momiji Serif",serif}
+.study-page main p,.credits p{color:inherit}
+.study-page .lead{color:var(--muted)}
+.study-page .hero{min-height:auto;padding:50px max(7%,calc((100% - 1180px)/2)) 65px;background:var(--paper);color:var(--navy)}
+.hero .label{margin:0}.hero .ja{color:var(--verm)}
+.hero .scene{background:linear-gradient(#192456,#3346a8);padding:32px 10px 16px;border-radius:24px;color:white;overflow:hidden}
+.hero .moon{width:min(70%,330px)}
+.hero .hills{display:none}
+.study-page .pause{bottom:8px}
+.study-page .hero h1{font-weight:400;font-size:clamp(46px,5.8vw,80px)}
+.study-page .mast a:hover,.study-page .end a:hover{color:var(--verm)}
+.study-page .mast .contact:hover{color:white}
+.study-page .picks{flex-wrap:wrap;justify-content:center}
+@media(max-width:760px){.study-page .hero{padding:32px 5% 64px}}
